@@ -7,6 +7,7 @@ The case studies already reference these filenames. Add your real images using t
 - sleep-watch: `cover.jpg`, `demo.jpg`, `vision.jpg`, `result.jpg`
 - math-game: `cover.jpg`, `game.jpg`, `levels.jpg`, `award.jpg`
 - gb-os: `cover.jpg`, `ubuntu.jpg`, `windows11.jpg`
+- voltiger: `cover.jpg`, `flavours.jpg`, `community.jpg`
 - parkgo: `cover.jpg`, `lab.jpg`, `flow.jpg`, `mobile.jpg`
 - basura-ia: `cover.jpg`, `detection.jpg`, `map.jpg`, `model.jpg`
 - museo-ar: `cover.jpg`, `object.jpg`, `ar.jpg`, `space.jpg`

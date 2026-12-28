@@ -16,6 +16,7 @@ export const showcase = {
   "adpilot-ai": { accent: "#ff6b57", deep: "#3a1410", art: "beams", mark: "AP", focus: "50% 50%" },
   "math-game": { accent: "#ffd23f", deep: "#332805", art: "tiles", mark: "π", focus: "50% 50%" },
   "gb-os": { accent: "#b794f6", deep: "#1d0f3a", art: "scan", mark: "GB", focus: "50% 50%" },
+  "voltiger": { accent: "#ff8c00", deep: "#2b0a1e", art: "beams", mark: "V", focus: "50% 50%" },
   "parkgo-services": { accent: "#4cc9f0", deep: "#06293a", art: "route", mark: "PG", focus: "50% 50%" },
   "basura-ia": { accent: "#a3e635", deep: "#1b2907", art: "detect", mark: "IA", focus: "50% 50%" },
   "museo-ar": { accent: "#e0b184", deep: "#33210f", art: "arch", mark: "AR", focus: "50% 50%" },

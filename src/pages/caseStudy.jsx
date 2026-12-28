@@ -47,7 +47,7 @@ export default function CaseStudy() {
           {(p.play || p.live || p.repo) && (
             <div className="case__actions" style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
               {p.play && (
-                <a className="btn btn--primary btn--lg" href="#play">Play it here ↓</a>
+                <a className="btn btn--primary btn--lg" href="#play">{p.play.cta ?? "Play it here ↓"}</a>
               )}
               {p.live && (
                 <a className="btn btn--primary btn--lg" href={p.live} target="_blank" rel="noreferrer">Visit project ↗</a>

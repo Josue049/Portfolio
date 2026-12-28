@@ -35,7 +35,7 @@ export default function PlayEmbed({ play, poster }) {
         ) : (
           <button type="button" className="play__start" onClick={() => setStarted(true)}>
             <img src={poster} alt="" loading="lazy" />
-            <span className="btn btn--primary btn--xl">▶ Play {option.label}</span>
+            <span className="btn btn--primary btn--xl">▶ {play.action ?? "Play"} {option.label}</span>
           </button>
         )}
       </div>
