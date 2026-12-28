@@ -102,12 +102,12 @@ export const projects = [
   },
   {
     id: "math-game",
-    title: "Math Game",
+    title: "MathVenture Island",
     eyebrow: "EdTech · Game",
     year: "2024",
     location: "France",
     summary: "An educational mathematics game that won 1st place in the CodePi Innovation Challenge.",
-    description: "Math Game was built around a simple challenge: make practicing mathematics feel more like play than homework. The project combined game mechanics, visual feedback and progressive challenges, and later received first place in the CodePi Innovation Challenge in France.",
+    description: "MathVenture Island was built around a simple challenge: make practicing mathematics feel more like play than homework. The project combined game mechanics, visual feedback and progressive challenges, and later received first place in the CodePi Innovation Challenge in France.",
     role: "Creator · developer",
     tech: ["Game Design", "Education", "Rapid Prototyping"],
     highlights: ["1st Place — CodePi Innovation Challenge, France.", "Designed around short, repeatable learning loops.", "One of my earliest international project recognitions."],
@@ -217,7 +217,7 @@ export const experience = [
 ];
 
 export const awards = [
-  { id: "codepi", title: "CodePi Innovation Challenge", subtitle: "1st Place · France", meta: ["Math Game", "International"], description: "First-place recognition for an educational mathematics game." },
+  { id: "codepi", title: "CodePi Innovation Challenge", subtitle: "1st Place · France", meta: ["MathVenture Island", "International"], description: "First-place recognition for an educational mathematics game." },
   { id: "concordia", title: "Concordia CS Hackathon", subtitle: "International hackathon", meta: ["Sleep Watch Alert", "Canada"], description: "Sleep Watch Alert was presented and recognized in the Concordia CS hackathon ecosystem." },
   { id: "dataton", title: "Datatón Labora Tech", subtitle: "Finalist", meta: ["MTPE", "AI", "10k+ participants"], description: "Finalist in a large national challenge focused on technology and employment solutions." },
 ];
