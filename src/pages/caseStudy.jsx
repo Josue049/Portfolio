@@ -3,6 +3,7 @@ import { useParams } from "react-router-dom";
 import { projects, awards, projectGroups } from "../data/portfolio";
 import { TLink } from "../components/TLink";
 import ProjectCover from "../components/ProjectCover";
+import PlayEmbed from "../components/PlayEmbed";
 import Reveal from "../components/Reveal";
 
 function Section({ label, children }) {
@@ -43,8 +44,11 @@ export default function CaseStudy() {
           <p className="eyebrow">{p.eyebrow} · {projectGroups[p.id]}</p>
           <h1>{p.title}</h1>
           <p className="case__lead">{p.summary}</p>
-          {(p.live || p.repo) && (
+          {(p.play || p.live || p.repo) && (
             <div className="case__actions" style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
+              {p.play && (
+                <a className="btn btn--primary btn--lg" href="#play">Play it here ↓</a>
+              )}
               {p.live && (
                 <a className="btn btn--primary btn--lg" href={p.live} target="_blank" rel="noreferrer">Visit project ↗</a>
               )}
@@ -68,6 +72,13 @@ export default function CaseStudy() {
           <ProjectCover project={p} vtName={`cover-${p.id}`} />
         </div>
       </div>
+
+      {p.play && (
+        <section className="container case__play" id="play">
+          <h2>{p.play.title}</h2>
+          <PlayEmbed play={p.play} poster={p.image} />
+        </section>
+      )}
 
       <div className="container case__sections">
         <Section label="Context"><p>{p.description}</p></Section>
